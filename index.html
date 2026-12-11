@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کارخانه برنج خوشه طلایی لاهیجان | نیم قرن اعتبار در یک دانه برنج</title>
+<meta name="description" content="فروشگاه اینترنتی لوکس کارخانه برنج خوشه طلایی لاهیجان - مستقیم از کارخانه، بدون واسطه. صدری، هاشمی، لاشه معطر.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#2E5A43;
+  --gold:#D4AF37;
+  --cream:#F9F6F0;
+  --ink:#1A2B22;
+  --paper:#FFFFFF;
+  --line:rgba(26,43,34,0.12);
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font-family:'Vazirmatn',system-ui,sans-serif;
+  line-height:1.8;
+  direction:rtl;
+  text-align:right;
+}
+button{font-family:inherit;cursor:pointer}
+img{display:block;max-width:100%}
+/* Nav */
+.nav{
+  position:fixed;top:10px;right:12px;left:12px;z-index:40;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:10px 14px;border-radius:18px;background:rgba(249,246,240,.72);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:1px solid rgba(212,175,55,.35);box-shadow:0 10px 30px rgba(26,43,34,.12);
+  opacity:0;visibility:hidden;transform:translateY(-14px);
+  transition:opacity .45s ease,transform .45s ease,visibility .45s;
+}
+.nav.show{opacity:1;visibility:visible;transform:none}
+.brand{border:0;background:none;color:var(--green);font-weight:900;font-size:15px;padding:8px 4px}
+.brand span{display:block;font-size:11px;color:#8A6D1F;font-weight:700;line-height:1.2}
+.nav-links{display:none;gap:2px}
+.nav-links button{border:0;background:none;color:var(--ink);font-size:13px;font-weight:700;padding:8px 8px;border-radius:10px}
+.nav-links button:hover{background:rgba(212,175,55,.16)}
+.cart-btn{display:inline-flex;align-items:center;gap:6px;border:0;background:var(--green);color:#FFF8E6;border-radius:999px;padding:10px 12px;font-weight:800;font-size:13px;min-height:44px}
+@media(min-width:860px){.nav{right:28px;left:28px}.nav-links{display:flex}}
+/* Hero */
+.hero{position:relative;height:300vh}
+.hero-sticky{position:sticky;top:0;height:100vh;overflow:hidden;background:#E9E2D2}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform;transition:transform .1s linear}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(249,246,240,.18),rgba(249,246,240,.42))}
+.hero-intro,.hero-main{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 20px}
+.hero-intro h1{color:#111;font-size:clamp(26px,7vw,54px);font-weight:900;line-height:1.35;max-width:820px;margin:0}
+.hero-intro p{margin-top:14px;font-size:15px;font-weight:700;color:#222}
+.arrow{display:inline-block;margin-top:8px;font-size:28px;color:var(--green);animation:floaty 1.8s ease-in-out infinite}
+.hero-main{justify-content:flex-end;padding-bottom:10vh}
+.eyebrow{display:inline-block;background:rgba(46,90,67,.92);color:var(--gold);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:800}
+.eyebrow.light{background:rgba(212,175,55,.18);color:var(--gold)}
+.hero-main h2{margin-top:14px;font-size:clamp(30px,8vw,62px);line-height:1.25;font-weight:900;color:var(--ink)}
+.hero-main p{max-width:680px;color:#2A3B32;font-size:clamp(15px,3.8vw,19px)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.btn-gold,.btn-green,.btn-ghost,.btn-link{border:0;border-radius:999px;min-height:48px;padding:12px 20px;font-weight:900;font-size:15px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-gold{background:var(--gold);color:#1A2B22;box-shadow:0 10px 24px rgba(212,175,55,.35)}
+.btn-green{background:var(--green);color:#FFF8E6}
+.btn-ghost{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid var(--line)}
+.btn-gold:hover,.btn-green:hover{transform:translateY(-2px)}
+.btn-gold:active,.btn-green:active,.btn-ghost:active{transform:translateY(0) scale(.98)}
+.btn-gold.full{width:100%}
+.btn-link{background:none;color:var(--green);padding:8px 6px;min-height:44px}
+/* Main */
+.main{padding:0 14px 20px}
+@media(min-width:860px){.main{padding-inline:28px}}
+.panel{padding:64px 0 8px;scroll-margin-top:110px}
+.section-head{text-align:center;max-width:760px;margin:0 auto 26px}
+.section-head h3,.vip h3{font-size:clamp(26px,6vw,40px);line-height:1.3;font-weight:900;margin:10px 0 4px}
+.section-head p{color:#4A5A51;margin:0}
+.grid3{display:grid;grid-template-columns:1fr;gap:18px;max-width:1180px;margin:0 auto}
+@media(min-width:860px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 14px 34px rgba(26,43,34,.08);transition:transform .22s ease,box-shadow .22s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(26,43,34,.14)}
+.card-media{position:relative;aspect-ratio:4/3;background:#E9E2D2;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{position:absolute;top:12px;right:12px;background:rgba(46,90,67,.92);color:#FFF8E6;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:900}
+.card-body{padding:18px}
+.card-body h4{margin:0;font-size:22px;font-weight:900;color:var(--green)}
+.card-sub{display:block;color:#8A6D1F;font-weight:800;font-size:13px;margin-top:2px}
+.card-desc{color:#41534A;margin:10px 0 0;font-size:14px}
+.card-body-text{color:#5A6B61;font-size:13px;margin:8px 0 0}
+.features{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:14px 0 0}
+.features li{background:rgba(212,175,55,.16);border:1px solid rgba(212,175,55,.45);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800}
+.card-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.gallery-row{display:flex;gap:8px;margin-top:14px}
+.gallery-row img{width:72px;height:52px;object-fit:cover;border-radius:12px}
+/* VIP */
+.vip{max-width:1180px;margin:64px auto 0;border-radius:28px;overflow:hidden;background:var(--green);color:#FFF8E6;scroll-margin-top:110px}
+.vip-copy{padding:28px 20px 6px}
+.vip h3{color:#FFF8E6}
+.vip p{color:rgba(255,248,230,.9);max-width:640px}
+.vip img{width:100%;height:280px;object-fit:cover;margin-top:18px}
+@media(min-width:860px){.vip{display:grid;grid-template-columns:1.1fr 1fr;align-items:stretch}.vip-copy{padding:44px}.vip img{height:100%;margin-top:0}}
+/* Story gallery */
+.gallery{display:grid;grid-template-columns:1fr;gap:12px;max-width:1180px;margin:0 auto}
+.gallery img{width:100%;height:260px;object-fit:cover;border-radius:20px}
+@media(min-width:860px){.gallery{grid-template-columns:2fr 1fr 1fr}.gallery img{height:320px}}
+/* Shipping */
+.ship-grid{display:grid;grid-template-columns:1fr;gap:12px;max-width:1180px;margin:0 auto}
+.ship-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 10px 24px rgba(26,43,34,.07)}
+.ship-card strong{display:block;font-size:18px;color:var(--green)}
+.ship-card span{color:#4A5A51;font-size:14px}
+@media(min-width:860px){.ship-grid{grid-template-columns:repeat(3,1fr)}}
+/* Quote */
+.quote{padding:20px;margin:0}
+.quote p{margin:0;color:#2A3B32;font-size:15px}
+.quote footer{margin-top:12px;color:var(--green);font-weight:900;font-size:13px}
+/* Footer */
+.footer{margin-top:64px;background:var(--ink);color:#FFF8E6;padding:34px 20px 44px;text-align:center}
+.footer-brand{font-size:22px;font-weight:900;color:var(--gold)}
+.footer-links{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.footer a{color:#FFF8E6;font-weight:800}
+.footer p{color:rgba(255,248,230,.72);font-size:13px;margin:14px 0 0}
+/* Reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+/* Drawer */
+.drawer-wrap{position:fixed;inset:0;z-index:60;display:flex;justify-content:flex-start}
+.drawer-bg{position:absolute;inset:0;border:0;background:rgba(26,43,34,.48)}
+.drawer{position:relative;width:min(92vw,420px);height:100vh;overflow:auto;background:var(--cream);padding:18px 18px 30px;box-shadow:0 0 50px rgba(0,0,0,.25)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between}
+.drawer-head h4{margin:0;font-size:22px}
+.close{width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.cart-list{list-style:none;padding:0;margin:16px 0;display:flex;flex-direction:column;gap:10px}
+.cart-item{display:grid;grid-template-columns:56px 1fr auto auto;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px}
+.cart-item img{width:56px;height:56px;object-fit:cover;border-radius:12px}
+.cart-item strong{display:block}
+.cart-item span{font-size:12px;color:#5A6B61}
+.qty{display:inline-flex;align-items:center;gap:6px}
+.qty button{width:34px;height:34px;border-radius:999px;border:1px solid var(--line);background:var(--cream);font-weight:900}
+.remove{border:0;background:none;color:#A33;font-weight:800;padding:8px}
+.empty,.hint{color:#4A5A51}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <button class="brand" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    خوشه طلایی <span>لاهیجان</span>
+  </button>
+  <nav class="nav-links">
+    <button onclick="go('products')">محصولات</button>
+    <button onclick="go('vip')">انبار اختصاصی</button>
+    <button onclick="go('story')">داستان ما</button>
+    <button onclick="go('shipping')">ارسال سفارشات</button>
+    <button onclick="go('learn')">دانستنی‌ها</button>
+  </nav>
+  <button class="cart-btn" onclick="openCart()" aria-label="سبد خرید">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 5h2l2.4 11h10.2L20 8H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    سبد خرید <span id="cartCount"></span>
+  </button>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-sticky">
+    <img class="hero-bg" id="heroBg" src="https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/ff0a974d85794a5a97257abb5af8d961092d5b40b1b14120adc2422db302fd75/7b5bd9af-0a55-4055-b52e-be34717ff839.jpeg" alt="برنج لاهیجان">
+    <div class="hero-scrim"></div>
+    <div class="hero-intro" id="heroIntro">
+      <h1>سفری به اصالت، از شالیزارهای لاهیجان تا سفره شما</h1>
+      <p>اسکرول کنید</p>
+      <span class="arrow" aria-hidden="true">↓</span>
+    </div>
+    <div class="hero-main" id="heroMain">
+      <div class="eyebrow">کارخانه برنج خوشه طلایی لاهیجان</div>
+      <h2>نیم قرن اعتبار در یک دانه برنج</h2>
+      <p>مستقیم از کارخانه خوشه طلایی لاهیجان، بدون واسطه. صدری، هاشمی، لاشه معطر.</p>
+      <div class="hero-actions">
+        <button class="btn-gold" onclick="go('products')">مشاهده محصولات</button>
+        <button class="btn-ghost" onclick="go('story')">داستان ما</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="main">
+  <section id="products" class="panel reveal">
+    <div class="section-head">
+      <h3>محصولات ما</h3>
+      <p>سه برنج اصلی لاهیجان، مستقیم از کارخانه و بدون واسطه</p>
+    </div>
+    <div class="grid3" id="productGrid"></div>
+  </section>
+
+  <section id="vip" class="vip reveal">
+    <div class="vip-copy">
+      <div class="eyebrow light">انبار اختصاصی VIP</div>
+      <h3>برنج شما، زیر نظر اقلیم کنترل‌شده</h3>
+      <p>مشتریان می‌توانند به‌صورت عمده خرید کنند و برنجشان در انبار اختصاصی ما با کنترل دقیق دما و رطوبت نگهداری شود؛ عطر و کیفیت تا روز تحویل حفظ می‌شود.</p>
+    </div>
+    <img src="https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/9f3072945b5d4c1db2f280e383b2a260ad8ac0c8d61a48b9bd0c46d1b0acbd7a/c5a55bdf-98ff-4f20-b196-e744981a6154.jpeg" alt="انبار برنج" loading="lazy">
+  </section>
+
+  <section id="story" class="panel reveal">
+    <div class="section-head">
+      <h3>داستان ما</h3>
+      <p>از شالیزار تا سفره، با همان وسواس نیم‌قرنه</p>
+    </div>
+    <div class="gallery">
+      <img src="https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/bf9629e496ae4e67ba124b27c0d44f3d9446accaed434052a8bfbbdb7fdfd0f7/69c15595-2b4a-49b3-bd29-952e330dfaa6.jpeg" alt="برنج در دست" loading="lazy">
+      <img src="https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/247bc5f01ac54f1e8ec0f1313d5715ad63f4264aef3a45e7b84184f69f43497b/4c00aeff-0dcf-4296-abc1-71ddbad20b6e.jpeg" alt="کیسه زرد برنج" loading="lazy">
+      <img src="https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/09367c61cfb342b0974cad5153b78d4ebc5a71de369a42129f5124e8b0e7bc30/3b83f1b7-97ca-4ab0-ac51-b5f64a64b779.jpeg" alt="نمای نزدیک برنج" loading="lazy">
+    </div>
+  </section>
+
+  <section id="shipping" class="panel reveal">
+    <div class="section-head">
+      <h3>ارسال سفارشات</h3>
+      <p>ارسال با پست، اتوبوس، یا نیسان درب منزل (خرید بالای ۳۰۰ کیلو در تهران و کرج).</p>
+    </div>
+    <div class="ship-grid">
+      <div class="ship-card"><strong>پست</strong><span>برای سفارش‌های شهری و بسته‌های سبک</span></div>
+      <div class="ship-card"><strong>اتوبوس</strong><span>برای شهرستان‌ها، سریع و مطمئن</span></div>
+      <div class="ship-card"><strong>نیسان درب منزل</strong><span>برای خرید بالای ۳۰۰ کیلو در تهران و کرج</span></div>
+    </div>
+  </section>
+
+  <section id="learn" class="panel reveal">
+    <div class="section-head">
+      <h3>دانستنی‌های برنج</h3>
+      <p>تاریخ، نگهداری و راز برنج لاهیجان</p>
+    </div>
+    <div class="grid3">
+      <article class="card">
+        <div class="card-media"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/bf9629e496ae4e67ba124b27c0d44f3d9446accaed434052a8bfbbdb7fdfd0f7/69c15595-2b4a-49b3-bd29-952e330dfaa6.jpeg" alt="چرا برنج لاهیجان خاص است؟" loading="lazy"></div>
+        <div class="card-body"><h4>چرا برنج لاهیجان خاص است؟</h4><p class="card-desc">خاک رسوبی، آب کوهپایه و آفتاب گیلان چه رازی در عطر این دانه پنهان کرده است.</p><p class="card-body-text">برنج لاهیجان با اقلیم مرطوب گیلان، خاک غنی و کاشت سنتی رشد می‌کند. همین ترکیب باعث می‌شود هر دانه، عطر طبیعی و بافت بلند داشته باشد.</p></div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/09367c61cfb342b0974cad5153b78d4ebc5a71de369a42129f5124e8b0e7bc30/3b83f1b7-97ca-4ab0-ac51-b5f64a64b779.jpeg" alt="برنج را چطور نگه داریم؟" loading="lazy"></div>
+        <div class="card-body"><h4>برنج را چطور نگه داریم؟</h4><p class="card-desc">دما، رطوبت و نور دشمن عطر برنج‌اند؛ چند قدم ساده برای نگهداری درست.</p><p class="card-body-text">برنج را در جای خشک و خنک، دور از نور و در کیسه محکم نگه دارید. در انبار اختصاصی ما، کنترل اقلیم این کار را برای شما انجام می‌دهد.</p></div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/2174721ab9044705ae7ea8a99c02e3bbfeac7bfc62fa4824ae8f4c0c106a35f9/870252c2-ed74-416c-8b5e-9c9d935ff519.jpeg" alt="صدری، هاشمی یا لاشه؟" loading="lazy"></div>
+        <div class="card-body"><h4>صدری، هاشمی یا لاشه؟</h4><p class="card-desc">تفاوت سه برنج معروف لاهیجان را در یک صفحه بشناسید و انتخاب درست داشته باشید.</p><p class="card-body-text">صدری بلند و کلاسیک، هاشمی خوش‌عطر و کشیده، و لاشه معطر اقتصادی است. هر سه از یک کارخانه، بدون واسطه به دست شما می‌رسد.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="panel reveal">
+    <div class="section-head"><h3>حرف مشتریان</h3><p>از تهران تا اهواز و مشهد</p></div>
+    <div class="grid3">
+      <blockquote class="card quote"><p>«دانه‌ها واقعا یکدست‌اند؛ هر بار که باز می‌کنم، همان کیفیت قبلی است. اعتماد نیم‌قرنه بی‌دلیل نیست.»</p><footer>تهران — مشتری کارخانه خوشه طلایی</footer></blockquote>
+      <blockquote class="card quote"><p>«ارسال تمیز و به‌موقع انجام شد و بسته‌بندی خیلی شیک بود. عطر و طعم دقیقا همان چیزی است که انتظار داشتم.»</p><footer>اهواز — مشتری کارخانه خوشه طلایی</footer></blockquote>
+      <blockquote class="card quote"><p>«شش ماه است برنج را در انبار VIP نگه داشته‌ام و هنوز عطرش تازه است. راحت و بدون نگرانی سفارش می‌دهم.»</p><footer>مشهد — مشتری کارخانه خوشه طلایی</footer></blockquote>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-brand">کارخانه برنج خوشه طلایی لاهیجان</div>
+  <div class="footer-links">
+    <a href="https://instagram.com/factttory" target="_blank" rel="noreferrer">اینستاگرام @factttory</a>
+    <span>واتساپ: برای سفارش و استعلام قیمت، از دکمه سبد خرید استفاده کنید</span>
+  </div>
+  <p>© کارخانه برنج خوشه طلایی لاهیجان — نیم قرن اعتبار در یک دانه برنج</p>
+</footer>
+
+<div id="drawerMount"></div>
+
+<script>
+const IMAGES = {
+  hashemiBag: "https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/bf5a87a9ae5a458da5766836a6ea31a5d2ef552c85784e419b9128f4ee04bff4/2a04e2cb-e10d-4152-b774-cc48649e09f6.jpeg",
+  whiteSack: "https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/9f3072945b5d4c1db2f280e383b2a260ad8ac0c8d61a48b9bd0c46d1b0acbd7a/c5a55bdf-98ff-4f20-b196-e744981a6154.jpeg",
+  yellowSack: "https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/247bc5f01ac54f1e8ec0f1313d5715ad63f4264aef3a45e7b84184f69f43497b/4c00aeff-0dcf-4296-abc1-71ddbad20b6e.jpeg",
+  handYellow: "https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/bf9629e496ae4e67ba124b27c0d44f3d9446accaed434052a8bfbbdb7fdfd0f7/69c15595-2b4a-49b3-bd29-952e330dfaa6.jpeg",
+  macroYellow: "https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/09367c61cfb342b0974cad5153b78d4ebc5a71de369a42129f5124e8b0e7bc30/3b83f1b7-97ca-4ab0-ac51-b5f64a64b779.jpeg",
+  handWhite: "https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/2174721ab9044705ae7ea8a99c02e3bbfeac7bfc62fa4824ae8f4c0c106a35f9/870252c2-ed74-416c-8b5e-9c9d935ff519.jpeg",
+  topWhite: "https://d34c7q5wjf4spy.cloudfront.net/6af18c52c7e89492b63f296b/ff0a974d85794a5a97257abb5af8d961092d5b40b1b14120adc2422db302fd75/7b5bd9af-0a55-4055-b52e-be34717ff839.jpeg"
+};
+const PRODUCTS = [
+  {id:'sadri', name:'برنج صدری', subtitle:'دانه بلند و قدیمی‌ترین برند لاهیجان', imageUrl:IMAGES.handWhite, galleryUrls:[IMAGES.whiteSack, IMAGES.topWhite], features:['بلندی دانه','عطر طبیعی','یکدستی و پاکی'], description:'صدری؛ برنجی بلند، سفید و خوش‌عطر که از دل شالیزارهای لاهیجان می‌آید. انتخابی برای سفره‌هایی که عطر و طعم واقعی می‌خواهند.'},
+  {id:'hashemi', name:'برنج هاشمی', subtitle:'خاصیت میوه‌ای و پخت کشیده', imageUrl:IMAGES.hashemiBag, galleryUrls:[IMAGES.handWhite, IMAGES.topWhite], features:['بلندی دانه','عطر طبیعی','یکدستی و پاکی'], description:'هاشمی درجه یک؛ خوش‌عطر، شفاف و یکدست. پس از سورتینگ مدرن، آماده است تا در قابلمه شما بهترین ظاهر و بافت را بسازد.'},
+  {id:'lasheh', name:'برنج لاشه معطر', subtitle:'عطر بالا و قیمت اقتصادی‌تر', imageUrl:IMAGES.macroYellow, galleryUrls:[IMAGES.yellowSack, IMAGES.handYellow], features:['بلندی دانه','عطر طبیعی','یکدستی و پاکی'], description:'لاشه معطر؛ انتخاب خانواده‌هایی که روزمره به برنجی معطر، سالم و خوش‌عطر نیاز دارند، بدون واسطه و مستقیم از کارخانه.'}
+];
+let cart = JSON.parse(localStorage.getItem('cart')||'[]');
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+function saveCart(){ localStorage.setItem('cart', JSON.stringify(cart)); }
+function count(){ return cart.reduce((n,c)=>n+c.qty,0); }
+function go(id){ document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'start'}); }
+window.go = go;
+function renderProducts(){
+  const grid=document.getElementById('productGrid');
+  grid.innerHTML = PRODUCTS.map(p=>`
+    <article class="card">
+      <div class="card-media"><img src="${p.imageUrl}" alt="${p.name}" loading="lazy"><span class="card-badge">${p.name}</span></div>
+      <div class="card-body">
+        <h4>${p.name}</h4>
+        <span class="card-sub">${p.subtitle}</span>
+        <p class="card-desc">${p.description}</p>
+        <ul class="features">${p.features.map(f=>`<li>${f}</li>`).join('')}</ul>
+        <div class="card-actions">
+          <button class="btn-green" onclick="addToCart('${p.id}', this)">افزودن به سبد</button>
+          <button class="btn-link" onclick="openCart()">استعلام قیمت و سفارش</button>
+        </div>
+        <div class="gallery-row">${p.galleryUrls.map(g=>`<img src="${g}" alt="${p.name}" loading="lazy">`).join('')}</div>
+      </div>
+    </article>`).join('');
+}
+function addToCart(id, btn){
+  const found=cart.find(c=>c.productId===id);
+  if(found) found.qty++; else cart.push({productId:id, qty:1});
+  saveCart(); renderCartCount();
+  if(btn){ const orig=btn.textContent; btn.textContent='به سبد اضافه شد'; setTimeout(()=>btn.textContent=orig,1400); }
+  openCart();
+}
+window.addToCart = addToCart;
+function renderCartCount(){
+  const c=count();
+  document.getElementById('cartCount').textContent = c>0?`(${c})`:'';
+}
+function openCart(){
+  const mount=document.getElementById('drawerMount');
+  mount.innerHTML=`
+  <div class="drawer-wrap" role="dialog" aria-modal="true" aria-label="سبد خرید">
+    <button class="drawer-bg" onclick="closeCart()" aria-label="بستن سبد"></button>
+    <aside class="drawer">
+      <div class="drawer-head"><h4>سبد خرید</h4><button class="close" onclick="closeCart()" aria-label="بستن">✕</button></div>
+      <div id="cartBody"></div>
+    </aside>
+  </div>`;
+  renderCartBody();
+}
+window.openCart=openCart;
+function closeCart(){ document.getElementById('drawerMount').innerHTML=''; }
+window.closeCart=closeCart;
+function renderCartBody(){
+  const body=document.getElementById('cartBody');
+  if(!body) return;
+  if(cart.length===0){ body.innerHTML='<p class="empty">سبد شما خالی است. از بخش محصولات، برنج موردنظرتان را اضافه کنید.</p>'; return; }
+  body.innerHTML=`
+    <ul class="cart-list">
+      ${cart.map(c=>{
+        const p=PRODUCTS.find(x=>x.id===c.productId);
+        return `<li class="cart-item">
+          <img src="${p?.imageUrl||''}" alt="${p?.name||''}">
+          <div><strong>${p?.name||''}</strong><span>${c.qty} کیسه</span></div>
+          <div class="qty">
+            <button onclick="changeQty('${c.productId}',1)" aria-label="افزایش">+</button><span>${c.qty}</span><button onclick="changeQty('${c.productId}',-1)" aria-label="کاهش">−</button>
+          </div>
+          <button class="remove" onclick="removeFromCart('${c.productId}')">حذف</button>
+        </li>`;
+      }).join('')}
+    </ul>
+    <button class="btn-gold full" onclick="copyOrder(this)">سفارش با واتساپ</button>
+    <p class="hint">متن سفارش کپی می‌شود؛ در واتساپ برای ما ارسال کنید تا قیمت و ارسال را اعلام کنیم.</p>
+    <button class="btn-link" onclick="clearCart()">خالی کردن سبد</button>`;
+}
+function changeQty(id,delta){
+  const it=cart.find(c=>c.productId===id); if(!it) return;
+  it.qty+=delta; if(it.qty<=0) cart=cart.filter(c=>c.productId!==id);
+  saveCart(); renderCartCount(); renderCartBody();
+}
+window.changeQty=changeQty;
+function removeFromCart(id){ cart=cart.filter(c=>c.productId!==id); saveCart(); renderCartCount(); renderCartBody(); }
+window.removeFromCart=removeFromCart;
+function clearCart(){ cart=[]; saveCart(); renderCartCount(); renderCartBody(); }
+window.clearCart=clearCart;
+function copyOrder(btn){
+  const lines=cart.map(c=>{ const p=PRODUCTS.find(x=>x.id===c.productId); return p?`${p.name} — ${c.qty} کیسه`:''; });
+  const text=`سلام، سفارش من از کارخانه برنج خوشه طلایی لاهیجان:\n${lines.join('\n')}\nلطفا قیمت و روش ارسال را اعلام کنید.`;
+  navigator.clipboard?.writeText(text).catch(()=>{});
+  const orig=btn.textContent; btn.textContent='متن سفارش کپی شد'; setTimeout(()=>btn.textContent=orig,2000);
+  // try open whatsapp generic if exists? Keep text copy only
+}
+window.copyOrder=copyOrder;
+
+// Hero scroll
+const hero=document.getElementById('hero'), heroBg=document.getElementById('heroBg'), heroIntro=document.getElementById('heroIntro'), heroMain=document.getElementById('heroMain'), nav=document.getElementById('nav');
+function updateHero(){
+  const rect=hero.getBoundingClientRect();
+  const total=hero.offsetHeight - window.innerHeight;
+  const progress= total>0? clamp(-rect.top/total):0;
+  heroBg.style.transform=`scale(${1.06+progress*0.18}) translateY(${progress*-16}px)`;
+  heroIntro.style.opacity= 1 - clamp(progress/0.3);
+  const heroIn= clamp((progress-0.3)/0.35);
+  heroMain.style.opacity=heroIn;
+  heroMain.style.transform=`translateY(${(1-heroIn)*34}px)`;
+  nav.classList.toggle('show', progress>0.35);
+}
+window.addEventListener('scroll', updateHero, {passive:true});
+window.addEventListener('resize', updateHero);
+
+// Reveal
+const io=new IntersectionObserver((entries)=>entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); }), {threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+renderProducts(); renderCartCount(); updateHero();
+</script>
+</body>
+</html>
